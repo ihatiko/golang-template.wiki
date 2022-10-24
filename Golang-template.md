@@ -1,1 +1,6 @@
-1
+# Golang-template
+
+Наш шаблон делится на несколько слоев:
+
+- Слой конфигураций [якорь]
+- Слой приложения [features](https://github.com/ihatiko/golang-template/tree/master/internal/features)
